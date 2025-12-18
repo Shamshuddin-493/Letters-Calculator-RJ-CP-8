@@ -1,0 +1,62 @@
+/* Write your code here. */
+/* General Reset and Layout */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #1dbf73, #64e6b3);
+  color: white;
+  padding: 0 5%;
+  box-sizing: border-box;
+}
+
+/* Left Section */
+.left-section {
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.content {
+  display: flex;
+}
+label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+input[type='text'] {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid white;
+  border-radius: 4px;
+  background-color: transparent;
+  color: white;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+input[type='text']::placeholder {
+  color: red;
+}
+
+/* Output box */
+.output-box {
+  background-color: white;
+  color: green;
+  font-weight: bold;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 18px;
+  display: inline-block;
+}
+
+/* Right Section (Image/Illustration) */
